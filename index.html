@@ -4,37 +4,61 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JM EUROALUM</title>
-<style>
-body{background:#0a0a0a;color:#fff;font-family:Arial;margin:0;text-align:center}
+<style>*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;color:#fff;font-family:Arial;text-align:center}
 h1,h2{color:#c9a227}
-header{background:#000;padding:20px;border-bottom:2px solid #c9a227}
-.logo{font-size:30px;color:#c9a227;font-weight:bold}
-.hero{padding:60px 20px}
+header{position:sticky;top:0;background:#000;padding:15px;border-bottom:2px solid #c9a227;z-index:9}
+.logo{font-size:28px;color:#c9a227;font-weight:bold;letter-spacing:2px}
+nav{margin-top:10px}
+nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:15px}
+.hero{padding:80px 20px;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url(https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200) center/cover}
+.hero h1{font-size:34px}
+.hero p{margin:15px 0 25px;font-size:18px}
 .btn{background:#25D366;color:#fff;padding:15px 25px;border-radius:30px;text-decoration:none;font-weight:bold}
-.card{background:#1a1a1a;border:1px solid #c9a227;border-radius:15px;padding:20px;margin:15px}
-img{width:92%;border-radius:15px;margin:10px 0}
-.wa{position:fixed;right:15px;bottom:15px;background:#25D366;width:60px;height:60px;border-radius:50%;font-size:30px;text-decoration:none}
+section{padding:40px 15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#1a1a1a;border:1px solid #c9a227;border-radius:15px;padding:18px 10px}
+.card h2{font-size:19px;margin-bottom:8px}
+.grid img{width:100%;height:150px;object-fit:cover;border-radius:12px;margin:0}
+.wa{position:fixed;right:15px;bottom:15px;background:#25D366;width:60px;height:60px;border-radius:50%;font-size:30px;text-decoration:none;line-height:60px}
 </style>
 </head>
-<body><header><div class="logo">JM EUROALUM</div>
-<p>Aluminio y Templados en Morelia</p></header>
-<div class="hero">
-<h1>Trabajos garantizados</h1>
-<p>Precios especiales a constructoras y arquitectos</p><br>
-<a class="btn" href="https://wa.me/524439639258">📲 Pedir cotización</a>
-</div>
-<h2>Nuestros Servicios</h2>
+<body>
+<header>
+<div class="logo">JM EUROALUM</div>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<div class="hero" id="inicio">
+<h1>Aluminio y Vidrio Templado</h1>
+<p>Trabajos garantizados<br>Precios especiales a constructoras</p>
+<a class="btn" href="https://wa.me/524439639258">Pedir cotización</a>
+</div><section id="servicios">
+<h2>Nuestros Servicios</h2><br>
+<div class="grid">
 <div class="card"><h2>🪟 Ventanas</h2><p>Línea española, nacional y eurovent</p></div>
 <div class="card"><h2>🚿 Canceles</h2><p>Vidrio templado y de plástico para baño</p></div>
 <div class="card"><h2>🏢 Fachadas y Domos</h2><p>Fachadas integrales de aluminio</p></div>
-<div class="card"><h2>💎 Vidrio</h2><p>De 3mm a 19mm, curvo e inastillable</p></div><h2>Galería de Trabajos</h2>
+<div class="card"><h2>💎 Vidrio</h2><p>De 3mm a 19mm, curvo e inastillable</p></div><h2>Galería de Trabajos</h2></div>
+</div></section>
+<section id="galeria">
+<h2>Galería de Trabajos</h2><br>
+<div class="grid">
 <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800">
 <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800">
-<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800">src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800">
+</div>
+</section>
+<section id="contacto">
 <h2>Contacto</h2>
 <p>📲 WhatsApp: 443 963 9258</p>
 <p>Morelia, Michoacán</p><br>
-<a class="btn" href="https://wa.me/524439639258">📲 Cotizar por WhatsApp</a>
+<a class="btn" href="https://wa.me/524439639258">📲 Cotizar por WhatsApp</a></section>
 <p><br>JM EUROALUM © 2026</p>
 <a class="wa" href="https://wa.me/524439639258">💬</a>
 </body>
